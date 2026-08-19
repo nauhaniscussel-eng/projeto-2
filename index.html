@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cantinho da Calma e Foco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <h1>Cantinho da Calma e Foco</h1>
+    <p>Seu espaço pessoal para relaxar, organizar e focar.</p>
+  </header>
+
+  <main class="dashboard-grid">
+    <!-- Respiração Guiada -->
+    <section class="card">
+      <h2>Respiração Guiada</h2>
+      <div class="breathing-container">
+        <div class="breathing-circle" id="breathCircle">
+          <span id="breathText">Pronto?</span>
+        </div>
+      </div>
+      <button id="startBreathingBtn" class="btn btn-primary">Iniciar Exercício</button>
+    </section>
+
+    <!-- Cronômetro Pomodoro -->
+    <section class="card">
+      <h2>Cronômetro de Foco</h2>
+      <div class="timer-display" id="timerDisplay">25:00</div>
+      <div class="btn-group">
+        <button id="startTimerBtn" class="btn btn-primary">Iniciar</button>
+        <button id="pauseTimerBtn" class="btn btn-secondary">Pausar</button>
+        <button id="resetTimerBtn" class="btn btn-outline">Resetar</button>
+      </div>
+    </section>
+
+    <!-- Gerador de Sons -->
+    <section class="card">
+      <h2>Sons Ambientais</h2>
+      <p class="card-subtitle">Áudio gerado em tempo real pelo navegador</p>
+      <div class="sound-controls">
+        <button id="toggleBrownNoise" class="btn btn-sound">🔊 Ruído Marrom</button>
+      </div>
+    </section>
+
+    <!-- Lista de Tarefas -->
+    <section class="card card-wide">
+      <h2>Lista de Tarefas</h2>
+      <form id="todoForm" class="todo-form">
+        <input type="text" id="todoInput" placeholder="Adicione uma nova tarefa..." required>
+        <button type="submit" class="btn btn-primary">Adicionar</button>
+      </form>
+      <ul id="todoList" class="todo-list"></ul>
+    </section>
+
+    <!-- Pop-it Digital -->
+    <section class="card">
+      <h2>Pop-it Digital</h2>
+      <div id="popitGrid" class="popit-grid"></div>
+      <button id="resetPopitBtn" class="btn btn-outline btn-sm">Reiniciar Bolhas</button>
+    </section>
+
+    <!-- Pausa Ativa -->
+    <section class="card">
+      <h2>Pausa Ativa</h2>
+      <p id="breakIdea" class="break-idea">Precisa de um respiro? Clique abaixo para uma sugestão rápida.</p>
+      <button id="randomBreakBtn" class="btn btn-accent">Sortear Pausa</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
